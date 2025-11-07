@@ -1,0 +1,30 @@
+.card {
+  width: 300px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 50px auto;
+}
+
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+h2 {
+  margin: 10px 0 5px 0;
+}
+
+h4 {
+  margin: 0 0 15px 0;
+  color: gray;
+  font-weight: 400;
+}
+
+.social-links a {
+  text-decoration: none;
+  margin: 0 5px;
+  color: #0073b1;
+}
